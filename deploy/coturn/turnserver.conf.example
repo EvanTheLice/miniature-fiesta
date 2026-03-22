@@ -1,0 +1,25 @@
+listening-port=3478
+listening-ip=0.0.0.0
+relay-ip=0.0.0.0
+
+# Replace this with your public IP or public/private mapping.
+# For NATed VPS setups you can use:
+# external-ip=PUBLIC_IP/PRIVATE_IP
+# Example:
+# external-ip=158.160.231.33/10.130.0.34
+
+fingerprint
+no-cli
+no-multicast-peers
+stale-nonce
+
+# Simple open relay for private testing. Do not expose this publicly without
+# understanding the abuse risk.
+no-auth
+
+min-port=50000
+max-port=50127
+
+# Enable these if you want TCP/TLS fallback later.
+no-tls
+no-dtls
